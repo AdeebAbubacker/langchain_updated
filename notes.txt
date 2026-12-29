@@ -5,3 +5,21 @@ uv add -r requirements.txt
 uv add ipykernel
 
 
+---------------------------------------------------------------------------------
+
+Messages in LANGCHAIN
+
+Messages are fundamental context of langchain
+
+3 Types
+
+
+Middleware
+
+Human in loop Middleware
+
+
+
+---------------------------------------------------------------------------------
+
+
