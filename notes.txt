@@ -1,0 +1,3 @@
+command
+
+uv init -> Initialize project using UV
